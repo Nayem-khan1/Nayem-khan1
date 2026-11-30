@@ -127,7 +127,7 @@ const nayem = {
   <tr>
     <td width="50%" align="center">
       <h3>🪐 Astronomy Pathshala</h3>
-      <a href="https://beta.astronomypathshala.com/">
+      <a href="https://public-website-phi-ten.vercel.app/">
         <img src="https://nayemkhan.me/image/projects/astronomy_pathshala.png" width="400" alt="Astronomy Pathshala" />
       </a>
       <br/><br/>
