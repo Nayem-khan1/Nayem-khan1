@@ -137,7 +137,7 @@ const nayem = {
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000" />
         <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=fff" />
       </p>
-      <a href="https://beta.astronomypathshala.com/">🔗 Live Demo</a> · <a href="https://github.com/Nayem-khan1/public-website">📂 Source Code</a>
+      <a href="https://public-website-phi-ten.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/Nayem-khan1/public-website">📂 Source Code</a>
     </td>
     <td width="50%" align="center">
       <h3>👤 Personal Portfolio</h3>
